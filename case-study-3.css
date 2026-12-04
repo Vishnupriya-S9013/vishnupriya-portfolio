@@ -10,6 +10,11 @@
 .cs3-goals .cs-h{margin-bottom:2.4rem}
 .cs3-goals p{text-align:center;font-size:clamp(1rem,1.5vw,1.05rem);line-height:1.8;color:#222}
 
+ /* Design direction: no underline, space under the heading, no phone images */
+  .cs-center hr{display:none}
+  .cs-center .cs-h{margin-bottom:2.5rem}
+  .cs-phone{display:none}
+
 /* DESIGN DIRECTION PANEL */
 .cs3-design{position:relative;background:#e0e0e0;padding:6rem 0 7rem;overflow:hidden;margin-bottom:7rem;min-height:1510px}
 .cs3-design .cs-center{margin-bottom:5rem}
