@@ -112,6 +112,9 @@ section{position:relative}
 
 @keyframes float{50%{transform:translateY(-6px)}}
 
+.cs-proto{display:inline-flex;align-items:center;gap:.6rem;margin-top:2.4rem;padding:.8rem 1.6rem;border:1.5px solid #222;border-radius:999px;font-family:var(--font-ui);font-size:.9rem;transition:background .25s,color .25s,transform .25s}
+.cs-proto:hover{background:#222;color:#fff;transform:translateY(-2px)}
+
 /* RESPONSIVE */
 @media (max-width:860px){
   .cs-wrap{padding:0 1.2rem}
